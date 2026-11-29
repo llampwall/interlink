@@ -34,7 +34,7 @@ None known
 - Expo/React Native WebView wrapper (`app/`, untracked since 2026-04) loading https://interlink.unkndlabs.com
 
 ---
-Last memory update: 2026-11-26
-Commits covered through: 884e7ac69bfc04f010bc6f6800978ca7ab7667df
+Last memory update: 2026-11-28
+Commits covered through: d02a1ef76011a2d07e17ca974ab7eadc1a5d8996
 
-<!-- chinvex:last-commit:884e7ac69bfc04f010bc6f6800978ca7ab7667df -->
+<!-- chinvex:last-commit:d02a1ef76011a2d07e17ca974ab7eadc1a5d8996 -->
