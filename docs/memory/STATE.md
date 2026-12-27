@@ -11,7 +11,7 @@ Maintain a custom fork of Telegram Web A (telegram-t) focused on a single "Main"
 - Weekly automated upstream sync (`sync-upstream.yml`) merges Ajaxy/telegram-tt, validates (check+test+build), and pushes only on success
 - No code changes since 2026-08-24; the recent commits are gitignore and memory updates
 - `serve.cjs` owner on 8445 is PID 6308 (`P:\software\bin\interlink.exe serve.cjs`, parent 4812, started 2026-12-21 20:24:08, no log pair written)
-- `logs/` is empty as of 2026-12-26 (it held 736 files on 2026-12-24; who cleared it is unknown, and the dir mtime still reads 2026-05-01). The on-disk restart history is gone, so the counts below come from earlier observations only
+- `logs/` is empty as of 2026-12-27 (it held 736 files on 2026-12-24; who cleared it is unknown, and the dir mtime still reads 2026-05-01). The on-disk restart history is gone, so the counts below come from earlier observations only
 - A dev server (`vite --port 1236`, Vite 8.0.0) was run on 2026-12-25 14:47 and left untracked `.codex-vite-html.log` / `.err.log` in the repo root
 
 ## Blockers
@@ -35,7 +35,7 @@ None known
 - Expo/React Native WebView wrapper (`app/`, untracked since 2026-04) loading https://interlink.unkndlabs.com
 
 ---
-Last memory update: 2026-12-26
-Commits covered through: 53e885e886b7d211ec3635c520f3ebf2e073750d
+Last memory update: 2026-12-27
+Commits covered through: 81e512ca7b4e8cafcf68aafd73d269e88a8ff595
 
-<!-- chinvex:last-commit:53e885e886b7d211ec3635c520f3ebf2e073750d -->
+<!-- chinvex:last-commit:81e512ca7b4e8cafcf68aafd73d269e88a8ff595 -->
